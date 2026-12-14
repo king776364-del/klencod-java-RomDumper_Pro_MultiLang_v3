@@ -1,0 +1,7 @@
+-optimizationpasses 5
+-dontusemixedcaseclassnames
+-dontskipnonpubliclibraryclasses
+-verbose
+-repackageclasses 'o'
+-allowaccessmodification
+-keepattributes *Annotation*
